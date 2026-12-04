@@ -115,29 +115,3 @@
 
 
 </div>
-
----
-
-## 🎯 Goals
-
-- Build projects that combine **data insights** with **full-stack development**
-- Keep learning and growing through courses and certifications
-- Open to **internships, collaborations and open-source contributions**
-
----
-
-## 📫 Let's Connect
-
-I'm always happy to chat about data, web development or new project ideas.
-
-<div align="center">
-
-📧 **divyagurav07@gmail.com** &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/divya-gurav-7b1b69441)
-
-<br>
-
-*⭐ If you like my work, consider giving my repos a star!*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="footer">
-
-</div>
