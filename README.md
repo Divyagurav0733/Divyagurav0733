@@ -76,18 +76,18 @@
 > Interactive dashboard analysing Amazon India e-commerce data to uncover sales and customer trends
 
 - 📊 **Focus:** Sales analysis, KPIs and business insights
-- 🛠️ **Tools:** Data Analysis & Visualization
+- 🛠️ **Tools:**  Python, Pandas, PostgreSQL, Power BI, Jupyter Notebook 
 
 ### 🎓 [TutoriaSalon](https://github.com/Divyagurav0733/TutoriaSalon)
 > A full-stack web application built with JavaScript
 
-- 💻 **Stack:** JavaScript, MERN stack
+- 💻 **Stack:** React.js, Vite, Express.js, Node.js, MongoDB Atlas, JWT, bcrypt, RBAC, Node Mailer, GitHub, Postman.
 - 🔐 **Concepts:** REST APIs, authentication
 
 ### 🛍️ [Customer Behaviour Dashboard](https://github.com/Divyagurav0733/Customer-Behaviour-Dashboard)
 > Understanding how customers shop, using data analysis and visualization
 
-- 📓 **Stack:** Python, Jupyter Notebook
+- 📓 **Stack:** Python, Pandas, PostgreSQL, Power BI, Jupyter Notebook 
 - 🔍 **Focus:** Customer segmentation and behaviour patterns
 
 ### 🇮🇳 [Niti Aayog Visualization](https://github.com/Divyagurav0733/Niti-Ayog-Visualization)
@@ -98,7 +98,7 @@
 ### 👗 [StyleAI](https://github.com/Divyagurav0733/StyleAI)
 > An AI-powered style and fashion web app
 
-- 💻 **Stack:** JavaScript, React.js
+- 💻 **Stack:** React.js, Vite, Node.js, Express.js, MongoDB Atlas, Mongoose, Google Gemini Vision API, JWT, bcrypt, Multer, Cloudinary, Chart.js, Axios, Postman, GitHub
 
 ### 📜 [My Certifications](https://github.com/Divyagurav0733/My-Certifications)
 > A collection of certificates from online courses and training programs
