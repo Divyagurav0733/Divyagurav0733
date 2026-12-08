@@ -2,7 +2,7 @@
 
 # Hi, I'm Divya Gurav 👋
 
-*MCA Student with a strong foundation in Data Analysis and Full Stack Development (MERN)*
+*MCA Student with a strong foundation in Full Stack Development (MERN) and Data Analysis *
 
 <br>
 
@@ -68,8 +68,6 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-
-
 
 
 
