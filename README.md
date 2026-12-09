@@ -70,37 +70,96 @@
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 
-
 ---
 
 ## 🚀 Featured Projects
-### 🇮🇳 [Niti Aayog Visualization](https://github.com/Divyagurav0733/Niti-Ayog-Visualization)
-> Visualizing NITI Aayog public data to make government indicators easy to understand
+### 🇮🇳 [Niti Aayog Visualization (SkillMap Goa)](https://github.com/Divyagurav0733/Niti-Ayog-Visualization) · [🌐 Live Demo](https://niti-ayog-website-gu.vercel.app/)
+> A research and analytics portal for the NITI Aayog study at Goa University, "Mapping Unemployment in Educated Youth of Goa"
 
-- 📈 **Focus:** Data storytelling with charts and dashboards
+The project maps the skill gap between educated youth and industry demands. It combines a public research landing page with a protected admin portal that manages student, alumni and admission data and visualises survey results.
+
+- 🙋‍♀️ **My role:** Created the student Google Form for data collection and built the student data dashboard
+- ✨ **Features:**
+  - Role-based admin portal with email OTP password reset
+  - Student and alumni dashboards that sync from Google Sheets every 5 minutes
+  - Excel/CSV import with automatic column mapping, and export
+  - Research and industry survey dashboards with one-click download of charts as a ZIP
+- 💻 **Stack:** React 18, Tailwind CSS, Recharts, Node.js, Express 5, MongoDB, Mongoose, JWT, bcryptjs, Google Sheets API, Multer, Nodemailer
 
 ### 👗 [StyleAI](https://github.com/Divyagurav0733/StyleAI)
-> An AI-powered style and fashion web app
+> An AI-powered outfit recommender built for Indian fashion
 
-- 💻 **Stack:** React.js, Vite, Node.js, Express.js, MongoDB Atlas, Mongoose, Google Gemini Vision API, JWT, bcrypt, Multer, Cloudinary, Chart.js, Axios, Postman, GitHub
+Upload photos of up to 5 outfits and tell it the occasion. StyleAI picks the best look and explains why, using your profile (skin tone, body type, style, city), the dress code and live weather. It sends everything to the Google Gemini Vision API and returns structured results.
 
-### 🎓 [TutoriaSalon](https://github.com/Divyagurav0733/TutoriaSalon)
-> A full-stack web application built with JavaScript
+- ✨ **Features:**
+  - Scores out of 10 for occasion fit, colour harmony, style match, formality, cultural fit and body-type match
+  - Ranking of all uploaded outfits
+  - Accessory suggestions and improvement tips
+  - Dress code decoder
+  - Wardrobe to save outfits
+  - Free and premium plans with manual UPI payment approval
+- 💻 **Stack:** React 18, Vite, React Router, Framer Motion, Chart.js, Node.js, Express.js, MongoDB Atlas, Mongoose, Google Gemini API, JWT, bcrypt, Multer, Cloudinary, Axios
 
-- 💻 **Stack:** React.js, Vite, Express.js, Node.js, MongoDB Atlas, JWT, bcrypt, RBAC, Node Mailer, GitHub, Postman.
-- 🔐 **Concepts:** REST APIs, authentication
+### 💇 [Tutoria Salon](https://github.com/Divyagurav0733/TutoriaSalon) · [🌐 Live Demo](https://tutoria-salon.vercel.app)
+> A full-stack salon booking platform built with the MERN stack
+
+Customers browse services and stylists, pick a time slot that is free at the moment of booking, and manage their appointments from a personal account. Availability is calculated on the server from stylist working hours, with automatic breaks between appointments.
+
+- 👤 **Customer side:**
+  - Three-step booking flow
+  - Live slot availability
+  - My Bookings page with Upcoming, Past and Cancelled tabs
+  - Cancellation up to 24 hours before the appointment
+- 🛠️ **Admin side:**
+  - Dashboard with bookings and revenue totals
+  - Booking management (edit or cancel with a reason)
+  - Statistics page with charts for top services, top stylists, revenue trends and status breakdowns
+- 🔐 **Concepts:** REST APIs, JWT authentication, role-based access control (RBAC), server-side slot validation
+- 💻 **Stack:** React 18, Vite, React Router, Axios, Node.js, Express.js, MongoDB Atlas, Mongoose, JWT, bcrypt, Nodemailer, Postman, GitHub
+
+### 📡 [Nodemon: Real-Time Asset Tracking & Theft Prevention](https://github.com/Divyagurav0733/YOUR-REPO-NAME)
+> An IoT and cloud system that tracks college IT assets across department zones and alerts staff to suspicious movement
+
+BLE tags on equipment such as laptops and monitors are detected by ESP32 gateways placed in each department. The gateways send events through Azure IoT Hub to Azure Functions, which apply anomaly rules, store the data in PostgreSQL and send alerts. A React dashboard shows live asset and gateway status. Built as a joint Cloud Computing and IoT lab project with Arpita Gawade.
+
+- ✨ **Features:**
+  - Entry and exit detection per zone, and tamper detection with a push button on the tag
+  - Alerts for unauthorised exits, off-hours movement, silent assets and offline gateways
+  - Authorised checkouts, so approved exits don't trigger alerts
+  - Email and SMS alerts through Azure Communication Services
+  - Gateway buffers up to 30 events while offline
+  - Dashboard with zone status, recent activity, alert history and per-asset history
+- ☁️ **Architecture:** BLE tags → ESP32 gateways → Azure IoT Hub (MQTT) → Azure Functions → PostgreSQL → Static Web Apps (API and React dashboard)
+- 🏗️ **Infrastructure:** Terraform and GitHub Actions for deployment
+- 💻 **Stack:** ESP32, Arduino (C++), NimBLE, MQTT, Azure IoT Hub, Azure Functions, Azure Communication Services, Azure Static Web Apps, PostgreSQL, Node.js, React, Vite, Terraform, GitHub Actions
 
 ### 📦 [Amazon India E-Commerce Dashboard](https://github.com/Divyagurav0733/Amazon-India-E-Commerce-Dashboard)
-> Interactive dashboard analysing Amazon India e-commerce data to uncover sales and customer trends
+> An interactive Power BI dashboard on Amazon India product sales data from Kaggle
 
-- 📊 **Focus:** Sales analysis, KPIs and business insights
-- 🛠️ **Tools:**  Python, Pandas, PostgreSQL, Power BI, Jupyter Notebook 
+It shows product ratings, reviews, discounts, brands and category performance.
+
+- 📊 **Dashboard:**
+  - KPI cards for average rating, total products, average discount and total categories
+  - Top 15 products by reviews and top 10 brands by reviews and rating
+  - Products by rating category and discount band
+  - Category slicer
+- 🛠️ **Tools:** Power BI, DAX, Power Query, Microsoft Excel
+
+### 🛍️ [Customer Behaviour Dashboard](https://github.com/Divyagurav0733/Customer-Behaviour-Dashboard)
+> An end-to-end data analytics project on customer shopping behaviour
+
+The project covers the full workflow: data cleaning and EDA in Python, SQL analysis in PostgreSQL, and an interactive Power BI dashboard.
+
+- 📊 **Dashboard:**
+  - KPI cards for average rating, average purchase amount and total customers
+  - Revenue by category, age group and gender
+  - Subscription and shipping insights, and top products by rating
+- 🔎 **Insights:** Clothing generated the highest revenue, young adults contributed the most, and most customers were non-subscribers
+- 🛠️ **Tools:** Python, Pandas, NumPy, PostgreSQL, SQL, Power BI, Jupyter Notebook
 
 
 ### 📜 [My Certifications](https://github.com/Divyagurav0733/My-Certifications)
 > A collection of certificates from online courses and training programs
-
----
 
 ## 📈 GitHub Stats
 
