@@ -78,8 +78,8 @@
 
 The project maps the skill gap between educated youth and industry demands. It combines a public research landing page with a protected admin portal that manages student, alumni and admission data and visualises survey results.
 
-- 🙋‍♀️ **My role:** Created the student Google Form for data collection and built the student data dashboard
-- ✨ **Features:**
+-  **My role:** Created the student Google Form for data collection and built the student data dashboard
+-  **Features:**
   - Role-based admin portal with email OTP password reset
   - Student and alumni dashboards that sync from Google Sheets every 5 minutes
   - Excel/CSV import with automatic column mapping, and export
@@ -100,7 +100,7 @@ Upload photos of up to 5 outfits and tell it the occasion. StyleAI picks the bes
   - Free and premium plans with manual UPI payment approval
 - 💻 **Stack:** React 18, Vite, React Router, Framer Motion, Chart.js, Node.js, Express.js, MongoDB Atlas, Mongoose, Google Gemini API, JWT, bcrypt, Multer, Cloudinary, Axios
 
-### 💇 [Tutoria Salon](https://github.com/Divyagurav0733/TutoriaSalon) · [🌐 Live Demo](https://tutoria-salon.vercel.app)
+### 💇 [Tutoria Salon](https://github.com/Divyagurav0733/TutoriaSalon) ·
 > A full-stack salon booking platform built with the MERN stack
 
 Customers browse services and stylists, pick a time slot that is free at the moment of booking, and manage their appointments from a personal account. Availability is calculated on the server from stylist working hours, with automatic breaks between appointments.
