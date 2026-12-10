@@ -157,6 +157,27 @@ The project covers the full workflow: data cleaning and EDA in Python, SQL analy
 - 🔎 **Insights:** Clothing generated the highest revenue, young adults contributed the most, and most customers were non-subscribers
 - 🛠️ **Tools:** Python, Pandas, NumPy, PostgreSQL, SQL, Power BI, Jupyter Notebook
 
+# 🎤 SpeakEdge: AI Interview Speaking Coach
+
+A mobile speaking coach that helps students practise interview answers out loud and see exactly where to improve.
+
+Record an answer to a real interview question, check the transcript, and get a score on clarity, pace, and fluency with AI feedback and a sample improved answer. Each day, a 5-minute drill and streak tracking keep practice consistent.
+
+Built for the MAD SEE Hackathon, Theme 2: Campus & Youth Empowerment.
+
+**✨ Features:**
+- Categorised question bank: self-introduction, strengths and weaknesses, project explanation, and HR basics
+- Record answers of up to 60 seconds, with a live transcript you can edit before scoring
+- Speaking score (0 to 100) with a breakdown: Clarity, Pace, and Fluency
+- Metrics: words per minute, filler words (um, uh, like, basically), long pauses, and answer length
+- AI feedback: structure comment, 2 to 3 improvement tips, and a sample improved answer
+- Daily 3-question drill, streak counter, and a 7-day score trend chart
+- Daily reminder notifications at a time the user chooses
+- Thumbs up/down on feedback and a "report a problem" button
+- Typed-answer fallback and clear states for a denied microphone, poor network, and errors
+- Privacy: audio is not stored, and users can delete all their data from Settings
+
+**💻 Stack:** React Native, Expo (SDK 54), React Navigation, expo-speech-recognition, AsyncStorage, expo-notifications, Node.js, Express, Anthropic API, Jest-free tests with node:test, EAS Build
 
 ### 📜 [My Certifications](https://github.com/Divyagurav0733/My-Certifications)
 > A collection of certificates from online courses and training programs
