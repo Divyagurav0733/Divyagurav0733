@@ -22,7 +22,7 @@
 - 💻 Building **Full Stack web apps** with the **MERN** stack
 - 📊 **Data Analysis & Visualization**: turning raw data into clear dashboards and insights
 - 💡 I love creating projects that solve real problems
-- 📍 Based in **Panaji, Goa, India**
+- 📍 Based in **Marcel, Goa, India**
 
 ---
 
